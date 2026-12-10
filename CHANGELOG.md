@@ -1,5 +1,7 @@
 ## v0.3.3 - 2026-11-26
 
+- Extend PHPUnit compatibility through version 13 and update the supported Laravel Pint dependency range.
+
 - Rebuild the printable report with a restrained editorial layout, strong typographic hierarchy, precise spacing, and print-first resource and component sections.
 - Remove dashboard-style report cards in favor of a clean technical document suitable for operational review.
 - Refresh dashboard CSS and JavaScript cache keys.
