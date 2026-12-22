@@ -1,3 +1,8 @@
+## v0.3.4 - 2026-12-22
+
+- Pin the PHP setup action to the latest immutable 2.41.0 release across CI workflows.
+- Keep GitHub Actions dependencies current and pinned to verified commits.
+
 ## v0.3.3 - 2026-11-26
 
 - Extend PHPUnit compatibility through version 13 and update the supported Laravel Pint dependency range.
